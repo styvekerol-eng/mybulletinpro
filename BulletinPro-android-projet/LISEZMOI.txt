@@ -1,0 +1,11 @@
+BulletinPro - projet Android (Capacitor)
+
+Obtenir l'APK sans rien installer (GitHub, gratuit) :
+1. Creez un compte sur github.com puis un nouveau depot (New repository).
+2. Cliquez "uploading an existing file" et envoyez TOUT le contenu de ce dossier
+   (y compris le dossier .github). Validez (Commit).
+3. Onglet "Actions" : le build "Build APK" demarre seul (3 a 6 minutes).
+4. Ouvrez le build termine > "Artifacts" > BulletinPro-apk : telechargez le zip, l'APK est dedans.
+5. Copiez app-debug.apk sur le telephone et installez-le (autoriser les sources inconnues).
+
+Pour modifier l'application : remplacez www/index.html par la nouvelle version et renvoyez-le sur GitHub.
